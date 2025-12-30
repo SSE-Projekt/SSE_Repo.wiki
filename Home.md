@@ -4,7 +4,7 @@
 
 ### 🔐 Anmeldung & Registrierung
 
-* [ ] Anmeldung mit Nutzername und Passwort möglich
+* [X] Anmeldung mit Nutzername und Passwort möglich
 * [ ] Sinnvolle Fehlermeldungen bei fehlgeschlagener Anmeldung
 * [ ] Registrierung als Benutzer möglich
 * [ ] Passwortstärke wird überprüft
